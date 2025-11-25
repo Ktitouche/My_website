@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Titouche Kamel</title>
+    <meta name="description"
+        content="Ing&eacute;nieur &eacute;lectronique et d&eacute;veloppeur web ind&eacute;pendant bas&eacute; &agrave; Alger. Conception de PCB, int&eacute;gration embarqu&eacute;e et applications web React sur mesure.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="#top">Kamel</a>
+            <nav class="nav" aria-label="Navigation principale">
+                <button class="nav__toggle" aria-expanded="false" aria-controls="primary-nav">
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                    <span class="sr-only">Afficher ou masquer la navigation</span>
+                </button>
+                <ul id="primary-nav" class="nav__list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Projets</a></li>
+                    <li><a href="#skills">Comp&eacute;tences</a></li>
+                    <li><a href="#process">M&eacute;thode</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" aria-label="Activer ou d&eacute;sactiver le mode sombre">
+                <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <p class="eyebrow">Ing&eacute;nieur &eacute;lectronique &bull; D&eacute;veloppeur web</p>
+                    <h1 id="hero-title">Je con&ccedil;ois des circuits imprim&eacute;s robustes et des interfaces web
+                        efficaces.</h1>
+                    <p class="lead">Je conçois des solutions électroniques et web sur mesure, avec la possibilité de
+                        combiner les deux.</p>
+                    <div class="cta-group">
+                        <a class="btn btn--primary" href="#contact">D&eacute;marrer un projet</a>
+                        <a class="btn btn--ghost" href="#portfolio">Voir mes r&eacute;alisations</a>
+                    </div>
+                    <dl class="hero__stats" aria-label="Points forts">
+                        <div>
+                            <dt>3+</dt>
+                            <dd>Ann&eacute;es en bureau d'&eacute;tudes</dd>
+                        </div>
+                        <div>
+                            <dt>10+</dt>
+                            <dd>PCB livr&eacute;s jusqu'&agrave; la fabrication</dd>
+                        </div>
+                        <div>
+                            <dt>3+</dt>
+                            <dd>Applications web en production</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <p class="eyebrow">Ce que je propose</p>
+                    <h2>Un accompagnement de l'id&eacute;e &agrave; la production</h2>
+                    <p class="section__intro">De la capture de sch&eacute;ma &agrave; l'interface utilisateur, je livre
+                        des syst&egrave;mes mesurables, document&eacute;s et pr&ecirc;ts pour la production.</p>
+                </div>
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Conception &amp; routage PCB</h3>
+                        <p>Cartes analogiques, capteurs basse consommation et prototypes pr&ecirc;ts &agrave; assembler.
+                            Je g&egrave;re le stackup, l'imp&eacute;dance et la revue DFM avec vos sous-traitants.</p>
+                        <ul>
+                            <li>Cartes multilayers</li>
+                            <li>Sourcing composants &amp; optimisation BOM</li>
+                            <li>Int&eacute;grit&eacute; du signal et CEM</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Int&eacute;gration embarqu&eacute;e</h3>
+                        <p>Cartes test&eacute;es sur banc, firmware de d&eacute;marrage et plans de validation pour que
+                            l'&eacute;quipe logicielle puisse it&eacute;rer sans surprise.</p>
+                        <ul>
+                            <li>S&eacute;lection de plateformes MCU</li>
+                            <li>Strat&eacute;gies de test automatis&eacute;</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Conception &amp; d&eacute;veloppement web</h3>
+                        <p>Sites et dashboards performants avec des stacks modernes</p>
+                        <ul>
+                            <li>Conception UI/UX responsive</li>
+                            <li>Sites statiques, SPAs et PWAs</li>
+                            <li>Int&eacute;gration APIs &amp; CMS</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <p class="eyebrow">R&eacute;alisations</p>
+                    <h2>Quelques projets r&eacute;cents</h2>
+                </div>
+                <div class="portfolio-grid">
+                    <article class="portfolio-card">
+                        <div class="portfolio-card__badge">&Eacute;lectronique</div>
+                        <h3>S&eacute;cheur de fruits</h3>
+                        <p>Conception de la carte electronique d'un secheur de fruits</p>
+                        <ul class="tag-list">
+                            <li>Deux couches</li>
+                            <li>KiCad</li>
+                            <li>Int&eacute;grit&eacute; du signal</li>
+                        </ul>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="portfolio-card__badge">&Eacute;lectronique</div>
+                        <h3>Robot Mobile</h3>
+                        <p>Le vibot est un robot mobile specialise dans le picking</p>
+                        <ul class="tag-list">
+                            <li>KiCad</li>
+                            <li>BLDC Motors</li>
+                            <li>Power Electronics</li>
+                        </ul>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="portfolio-card__badge">Web</div>
+                        <h3>Site Web Clinique</h3>
+                        <p>Développement d'un site web pour une clinique locale avec intégration de fonctionnalités de
+                            prise de rendez-vous en ligne.</p>
+                        <ul class="tag-list">
+                            <li>Html</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Node.js</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <p class="eyebrow">Bo&icirc;te &agrave; outils</p>
+                    <h2>Technologies que j'utilise au quotidien</h2>
+                </div>
+                <div class="skills">
+                    <dl>
+                        <dt>Logicielle</dt>
+                        <dd>KiCad, SolidWorks, LTspice</dd>
+                    </dl>
+                    <dl>
+                        <dt>Embarqu&eacute;</dt>
+                        <dd>Raspberry Pi, Atmega, ESP32, Teensy</dd>
+                    </dl>
+                    <dl>
+                        <dt>Web</dt>
+                        <dd>TypeScript, React, Next.js, Node.js, D3.js</dd>
+                    </dl>
+                    <dl>
+                        <dt>Ops</dt>
+                        <dd>GitHub Actions, Docker,IoT,</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <p class="eyebrow">Fa&ccedil;on de travailler</p>
+                    <h2>Collaboration simple et structur&eacute;e</h2>
+                </div>
+                <ol class="process">
+                    <li>
+                        <h3>Comprendre</h3>
+                        <p>Audit du besoin, relev&eacute;s terrain si n&eacute;cessaire et cahier des charges
+                            partageable avec les d&eacute;cideurs.</p>
+                    </li>
+                    <li>
+                        <h3>Prototyper</h3>
+                        <p>It&eacute;rations courtes sur sch&eacute;mas, gerbers ou maquettes web, avec revues
+                            hebdomadaires et mesures &agrave; l'appui.</p>
+                    </li>
+                    <li>
+                        <h3>Livrer</h3>
+                        <p>Dossiers de fabrication, scripts de tests et documentation pas &agrave; pas pour faciliter
+                            l'industrialisation ou la mise en ligne.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <p class="eyebrow">Entrons en contact</p>
+                    <h2>Parlez-moi de votre prochain projet</h2>
+                    <p class="section__intro">Un simple message suffit&nbsp;: je vous r&eacute;ponds sous deux jours
+                        ouvr&eacute;s pour planifier la suite.</p>
+                </div>
+                <div class="contact-card" aria-label="Coordonn&eacute;es">
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-label">Email</span>
+                            <a class="contact-value" href="mailto:ktitouche404@gmail.com">ktitouche404@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">T&eacute;l&eacute;phone</span>
+                            <a class="contact-value" href="tel:+213557937423">0557 93 74 23</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">Disponibilit&eacute;</span>
+                            <span class="contact-value">Toujours disponible</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Kamel. Con&ccedil;u &agrave; la crois&eacute;e des &eacute;lectrons et des
+                pixels.</p>
+            <div class="footer-links">
+                <a href="mailto:ktitouche404@gmail.com">ktitouche404@gmail.com</a>
+                <a href="https://www.linkedin.com/in/kamel-titouche-252341290/" target="_blank"
+                    rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
